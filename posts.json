@@ -1,0 +1,42 @@
+[
+ {
+  "platform": "linkedin",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532012699312869376/",
+  "date": "2026-11-28",
+  "topic": "blinkit-late-orders",
+  "kind": "Post",
+  "title": "Order totals matched quantity × price on only 1 of 5,000 orders",
+  "image": "assets/posts/blinkit-late-orders-linkedin.webp",
+  "seq": 1
+ },
+ {
+  "platform": "instagram",
+  "url": "https://www.instagram.com/p/DgUEtGAE3JD/",
+  "date": "2026-11-29",
+  "topic": "intro",
+  "kind": "Carousel",
+  "title": "Hi, I'm Divit. I'm The Data Wolf.",
+  "image": "assets/posts/intro-instagram.webp",
+  "seq": 2
+ },
+ {
+  "platform": "instagram",
+  "url": "https://www.instagram.com/p/DgUE59EE3DH/",
+  "date": "2026-11-29",
+  "topic": "dax-mistakes",
+  "kind": "Carousel",
+  "title": "5 DAX mistakes that break your totals",
+  "image": "assets/posts/dax-mistakes-instagram.webp",
+  "seq": 3
+ },
+ {
+  "platform": "linkedin",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532703479904145408/",
+  "date": "2026-11-29",
+  "topic": "dax-mistakes",
+  "kind": "Document",
+  "title": "5 DAX mistakes that break your totals",
+  "image": "assets/posts/dax-mistakes-linkedin.webp",
+  "seq": 4
+ }
+]

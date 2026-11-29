@@ -139,6 +139,17 @@
   .btn-ghost:hover{background:var(--line);transform:translateY(-2px)}
   @media (max-width:420px){.short{grid-template-columns:136px 1fr;gap:12px}}
 
+  /* latest posts */
+  .posts{display:grid;gap:8px;margin-top:16px}
+  .post{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;background:var(--panel);
+        border:1px solid var(--line);border-radius:12px;padding:8px;
+        transition:transform .3s var(--ease),background-color .3s var(--ease)}
+  .post:hover{background:var(--panel-2);transform:translateY(-2px)}
+  .post img{width:72px;height:90px;object-fit:cover;border-radius:4px;display:block}
+  .post .txt{display:grid;gap:4px}
+  .post .plat{display:flex;align-items:center;gap:4px;color:var(--teal-soft)}
+  @media (prefers-reduced-motion:reduce){.post{transition:none}}
+
   /* project images */
   .card img{width:100%;height:auto;aspect-ratio:16/9.5;object-fit:cover;object-position:top;border-radius:8px;
             margin-bottom:12px;display:block;border:1px solid var(--line)}
@@ -205,6 +216,30 @@
           <a class="btn btn-ghost button-md" href="https://www.youtube.com/shorts/pJGLEJJo1Pg" target="_blank" rel="noopener">Watch on YouTube</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="posts" class="reveal" aria-labelledby="posts-h">
+    <p class="kicker caption-3">On Instagram and LinkedIn</p>
+    <h2 id="posts-h" class="heading-5">Latest posts</h2>
+    <div class="posts">
+      <!--posts:start-->
+      <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7532703479904145408/" target="_blank" rel="noopener">
+        <img src="assets/posts/dax-mistakes-linkedin.webp" alt="" width="120" height="150" loading="lazy" decoding="async">
+        <span class="txt"><span class="plat caption-5"><svg width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M216 24H40a16 16 0 0 0-16 16v176a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V40a16 16 0 0 0-16-16Zm0 192H40V40h176Zm-120-104v64a8 8 0 0 1-16 0v-64a8 8 0 0 1 16 0Zm88 28v36a8 8 0 0 1-16 0v-36a20 20 0 0 0-40 0v36a8 8 0 0 1-16 0v-64a8 8 0 0 1 15.79-1.78A36 36 0 0 1 184 140Zm-84-56a12 12 0 1 1-12-12 12 12 0 0 1 12 12Z"/></svg>LinkedIn · Document</span>
+        <span class="title-3">5 DAX mistakes that break your totals</span>
+        <span class="caption-5 muted">View on LinkedIn</span></span></a>
+      <a class="post" href="https://www.instagram.com/p/DgUEtGAE3JD/" target="_blank" rel="noopener">
+        <img src="assets/posts/intro-instagram.webp" alt="" width="120" height="150" loading="lazy" decoding="async">
+        <span class="txt"><span class="plat caption-5"><svg width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 80a48 48 0 1 0 48 48 48.05 48.05 0 0 0-48-48Zm0 80a32 32 0 1 1 32-32 32 32 0 0 1-32 32Zm48-136H80a56.06 56.06 0 0 0-56 56v96a56.06 56.06 0 0 0 56 56h96a56.06 56.06 0 0 0 56-56V80a56.06 56.06 0 0 0-56-56Zm40 152a40 40 0 0 1-40 40H80a40 40 0 0 1-40-40V80a40 40 0 0 1 40-40h96a40 40 0 0 1 40 40ZM192 76a12 12 0 1 1-12-12 12 12 0 0 1 12 12Z"/></svg>Instagram · Carousel</span>
+        <span class="title-3">Hi, I&#x27;m Divit. I&#x27;m The Data Wolf.</span>
+        <span class="caption-5 muted">View on Instagram</span></span></a>
+      <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7532012699312869376/" target="_blank" rel="noopener">
+        <img src="assets/posts/blinkit-late-orders-linkedin.webp" alt="" width="120" height="150" loading="lazy" decoding="async">
+        <span class="txt"><span class="plat caption-5"><svg width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M216 24H40a16 16 0 0 0-16 16v176a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V40a16 16 0 0 0-16-16Zm0 192H40V40h176Zm-120-104v64a8 8 0 0 1-16 0v-64a8 8 0 0 1 16 0Zm88 28v36a8 8 0 0 1-16 0v-36a20 20 0 0 0-40 0v36a8 8 0 0 1-16 0v-64a8 8 0 0 1 15.79-1.78A36 36 0 0 1 184 140Zm-84-56a12 12 0 1 1-12-12 12 12 0 0 1 12 12Z"/></svg>LinkedIn · Post</span>
+        <span class="title-3">Order totals matched quantity × price on only 1 of 5,000 orders</span>
+        <span class="caption-5 muted">View on LinkedIn</span></span></a>
+      <!--posts:end-->
     </div>
   </section>
 
