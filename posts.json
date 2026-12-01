@@ -38,5 +38,15 @@
   "title": "5 DAX mistakes that break your totals",
   "image": "assets/posts/dax-mistakes-linkedin.webp",
   "seq": 4
+ },
+ {
+  "platform": "instagram",
+  "url": "https://www.instagram.com/reel/DgaLGM1Aaqq/",
+  "date": "2026-12-01",
+  "topic": "blinkit-late-orders",
+  "kind": "Reel",
+  "title": "Data Detective: 1 in 3 orders late. Did ratings drop?",
+  "image": "assets/posts/blinkit-late-orders-instagram.webp",
+  "seq": 5
  }
 ]
